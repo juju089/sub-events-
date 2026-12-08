@@ -1,57 +1,9 @@
 {
   "source": "https://kalender.subonline.org/events-im-zentrum/",
-  "updatedAt": "2026-12-06T14:40:00Z",
-  "fromDate": "2026-12-06",
-  "throughDate": "2027-06-03",
+  "updatedAt": "2026-12-08T17:08:20Z",
+  "fromDate": "2026-12-08",
+  "throughDate": "2027-06-05",
   "events": [
-    {
-      "id": "sub-275801@sub-events",
-      "date": "2026-12-06",
-      "title": "Advents – Kaffee & Kuchen",
-      "description": "",
-      "start": "15:00",
-      "end": "19:00",
-      "endDate": "2026-12-06",
-      "allDay": false,
-      "startUtc": "2026-12-06T14:00:00Z",
-      "endUtc": "2026-12-06T18:00:00Z",
-      "location": "Ort siehe Originaltermin",
-      "category": "Im Zentrum",
-      "ticket": null,
-      "source": "https://kalender.subonline.org/event/advents-kaffee-kuchen-2/"
-    },
-    {
-      "id": "sub-275800@sub-events",
-      "date": "2026-12-06",
-      "title": "Kaffee & Kuchen",
-      "description": "Kaffee & Kuchen (am 1. und 3. Sonntag im Monat)",
-      "start": "15:00",
-      "end": "19:00",
-      "endDate": "2026-12-06",
-      "allDay": false,
-      "startUtc": "2026-12-06T14:00:00Z",
-      "endUtc": "2026-12-06T18:00:00Z",
-      "location": "Sub – Schwules Kommunikations- und Kulturzentrum München e.V., Müllerstraße 14, 80469 München, Deutschland",
-      "category": "Im Zentrum",
-      "ticket": null,
-      "source": "https://kalender.subonline.org/event/kaffee-kuchen-27/"
-    },
-    {
-      "id": "sub-280463@sub-events",
-      "date": "2026-12-06",
-      "title": "AG Queere Geschichte München",
-      "description": "",
-      "start": "15:30",
-      "end": "19:00",
-      "endDate": "2026-12-06",
-      "allDay": false,
-      "startUtc": "2026-12-06T14:30:00Z",
-      "endUtc": "2026-12-06T18:00:00Z",
-      "location": "Ort siehe Originaltermin",
-      "category": "Im Zentrum",
-      "ticket": null,
-      "source": "https://kalender.subonline.org/event/ag-queere-geschichte-munchen-2/"
-    },
     {
       "id": "sub-276014@sub-events",
       "date": "2026-12-08",
@@ -1043,22 +995,6 @@
       "category": "Im Zentrum",
       "ticket": null,
       "source": "https://kalender.subonline.org/event/selbsthilfe-alkoholabhangigkeit-eine-gruppe-vom-blauen-kreuz-munchen-e-v-im-sub-fur-schwule-bisexuelle-und-queere-manner-25/"
-    },
-    {
-      "id": "sub-279694@sub-events",
-      "date": "2027-01-06",
-      "title": "Schwule und bisexuelle Väter und Ehemänner",
-      "description": "",
-      "start": "20:00",
-      "end": "22:00",
-      "endDate": "2027-01-06",
-      "allDay": false,
-      "startUtc": "2027-01-06T19:00:00Z",
-      "endUtc": "2027-01-06T21:00:00Z",
-      "location": "Ort siehe Originaltermin",
-      "category": "Im Zentrum",
-      "ticket": null,
-      "source": "https://kalender.subonline.org/event/schwule-und-bisexuelle-vater-und-ehemanner-9/"
     },
     {
       "id": "sub-279794@sub-events",
@@ -2931,6 +2867,38 @@
       "category": "Im Zentrum",
       "ticket": null,
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-64/"
+    },
+    {
+      "id": "sub-298343@sub-events",
+      "date": "2027-03-07",
+      "title": "Kaffee & Kuchen",
+      "description": "Kaffee & Kuchen (am 1. und 3. Sonntag im Monat)",
+      "start": "15:00",
+      "end": "19:00",
+      "endDate": "2027-03-07",
+      "allDay": false,
+      "startUtc": "2027-03-07T14:00:00Z",
+      "endUtc": "2027-03-07T18:00:00Z",
+      "location": "Sub – Schwules Kommunikations- und Kulturzentrum München e.V., Müllerstraße 14, 80469 München, Deutschland",
+      "category": "Im Zentrum",
+      "ticket": null,
+      "source": "https://kalender.subonline.org/event/kaffee-kuchen-27/"
+    },
+    {
+      "id": "sub-298799@sub-events",
+      "date": "2027-03-08",
+      "title": "„Bräurosl-Montag“ am Nockherberg",
+      "description": "mittendrin München 🏳️‍🌈 #Sondertreffen | Orga: Moritz || 📢 ANMELDUNG & INFOS im Kanal: https://t1p.de/mittendrin-kanal || 💡 Anmeldung und Vorkasse erforderlich || ✉️ KONTAKT: mittendrin@subonline.org | 🔗 INFOS: https://t1p.de/mittendrin-infos",
+      "start": null,
+      "end": null,
+      "endDate": "2027-03-10",
+      "allDay": true,
+      "startUtc": "2027-03-08T01:00:00Z",
+      "endUtc": "2027-03-09T00:59:59Z",
+      "location": "Paulaner am Nockherberg, Hochstraße 77, 81541 München, Deutschland",
+      "category": "Mittendrin",
+      "ticket": null,
+      "source": "https://kalender.subonline.org/event/braurosl-montag-am-nockherberg/"
     }
   ]
 }

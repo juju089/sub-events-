@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "checkedAt": "2026-12-07T17:30:01Z",
-  "message": "Abruf fehlgeschlagen. Bisheriger Datenstand bleibt erhalten."
+  "ok": true,
+  "checkedAt": "2026-12-08T17:08:20Z",
+  "message": "Abruf erfolgreich"
 }
