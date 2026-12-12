@@ -1,8 +1,8 @@
 {
   "source": "https://kalender.subonline.org/events-im-zentrum/",
-  "updatedAt": "2026-12-11T22:22:04Z",
-  "fromDate": "2026-12-11",
-  "throughDate": "2027-06-08",
+  "updatedAt": "2026-12-12T21:00:29Z",
+  "fromDate": "2026-12-12",
+  "throughDate": "2027-06-09",
   "events": [
     {
       "id": "sub-276574@sub-events",
@@ -2883,6 +2883,38 @@
       "category": "Im Zentrum",
       "ticket": null,
       "source": "https://kalender.subonline.org/event/cercle-francais-50/"
+    },
+    {
+      "id": "sub-299398@sub-events",
+      "date": "2027-03-12",
+      "title": "Kostenloser Testabend im Sub",
+      "description": "",
+      "start": "17:00",
+      "end": "20:00",
+      "endDate": "2027-03-12",
+      "allDay": false,
+      "startUtc": "2027-03-12T16:00:00Z",
+      "endUtc": "2027-03-12T19:00:00Z",
+      "location": "Ort siehe Originaltermin",
+      "category": "Im Zentrum",
+      "ticket": null,
+      "source": "https://kalender.subonline.org/event/kostenloser-testabend-im-sub-8/"
+    },
+    {
+      "id": "sub-299399@sub-events",
+      "date": "2027-03-12",
+      "title": "VIVA TS Treffen",
+      "description": "",
+      "start": "20:00",
+      "end": "22:30",
+      "endDate": "2027-03-12",
+      "allDay": false,
+      "startUtc": "2027-03-12T19:00:00Z",
+      "endUtc": "2027-03-12T21:30:00Z",
+      "location": "Ort siehe Originaltermin",
+      "category": "Im Zentrum",
+      "ticket": null,
+      "source": "https://kalender.subonline.org/event/viva-ts-treffen-53/"
     }
   ]
 }
