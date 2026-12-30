@@ -1,25 +1,9 @@
 {
   "source": "https://kalender.subonline.org/events-im-zentrum/",
-  "updatedAt": "2026-12-29T13:55:54Z",
-  "fromDate": "2026-12-29",
-  "throughDate": "2027-06-26",
+  "updatedAt": "2026-12-30T13:07:36Z",
+  "fromDate": "2026-12-30",
+  "throughDate": "2027-06-27",
   "events": [
-    {
-      "id": "sub-279066@sub-events",
-      "date": "2026-12-29",
-      "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
-      "description": "",
-      "start": "19:30",
-      "end": "21:00",
-      "endDate": "2026-12-29",
-      "allDay": false,
-      "startUtc": "2026-12-29T18:30:00Z",
-      "endUtc": "2026-12-29T20:00:00Z",
-      "location": "Ort siehe Originaltermin",
-      "category": "Im Zentrum",
-      "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-44/"
-    },
     {
       "id": "sub-279135@sub-events",
       "date": "2026-12-30",
@@ -149,20 +133,20 @@
       "source": "https://kalender.subonline.org/event/mittendrin-meeteat-im-cafe-gluck-5/"
     },
     {
-      "id": "sub-279612@sub-events",
+      "id": "sub-304175@sub-events",
       "date": "2027-01-05",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-01-05",
       "allDay": false,
       "startUtc": "2027-01-05T18:30:00Z",
-      "endUtc": "2027-01-05T20:00:00Z",
+      "endUtc": "2027-01-05T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-45/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-52/"
     },
     {
       "id": "sub-279699@sub-events",
@@ -325,20 +309,20 @@
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-57/"
     },
     {
-      "id": "sub-280519@sub-events",
+      "id": "sub-304176@sub-events",
       "date": "2027-01-12",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-01-12",
       "allDay": false,
       "startUtc": "2027-01-12T18:30:00Z",
-      "endUtc": "2027-01-12T20:00:00Z",
+      "endUtc": "2027-01-12T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-46/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-53/"
     },
     {
       "id": "sub-280578@sub-events",
@@ -549,20 +533,20 @@
       "source": "https://kalender.subonline.org/event/regenbogenvater-10/"
     },
     {
-      "id": "sub-281441@sub-events",
+      "id": "sub-304177@sub-events",
       "date": "2027-01-19",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-01-19",
       "allDay": false,
       "startUtc": "2027-01-19T18:30:00Z",
-      "endUtc": "2027-01-19T20:00:00Z",
+      "endUtc": "2027-01-19T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-47/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-54/"
     },
     {
       "id": "sub-281442@sub-events",
@@ -789,20 +773,20 @@
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-46/"
     },
     {
-      "id": "sub-284884@sub-events",
+      "id": "sub-304178@sub-events",
       "date": "2027-01-26",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-01-26",
       "allDay": false,
       "startUtc": "2027-01-26T18:30:00Z",
-      "endUtc": "2027-01-26T20:00:00Z",
+      "endUtc": "2027-01-26T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-35/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-55/"
     },
     {
       "id": "sub-285237@sub-events",
@@ -981,20 +965,20 @@
       "source": "https://kalender.subonline.org/event/mittendrin-meeteat-im-cafe-gluck-6/"
     },
     {
-      "id": "sub-287808@sub-events",
+      "id": "sub-304179@sub-events",
       "date": "2027-02-02",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-02-02",
       "allDay": false,
       "startUtc": "2027-02-02T18:30:00Z",
-      "endUtc": "2027-02-02T20:00:00Z",
+      "endUtc": "2027-02-02T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-36/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-56/"
     },
     {
       "id": "sub-288283@sub-events",
@@ -1221,20 +1205,20 @@
       "source": "https://kalender.subonline.org/event/kaffee-kuchen-31/"
     },
     {
-      "id": "sub-289641@sub-events",
+      "id": "sub-304180@sub-events",
       "date": "2027-02-09",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-02-09",
       "allDay": false,
       "startUtc": "2027-02-09T18:30:00Z",
-      "endUtc": "2027-02-09T20:00:00Z",
+      "endUtc": "2027-02-09T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-37/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-57/"
     },
     {
       "id": "sub-290628@sub-events",
@@ -1397,20 +1381,20 @@
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-61/"
     },
     {
-      "id": "sub-293109@sub-events",
+      "id": "sub-304181@sub-events",
       "date": "2027-02-16",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-02-16",
       "allDay": false,
       "startUtc": "2027-02-16T18:30:00Z",
-      "endUtc": "2027-02-16T20:00:00Z",
+      "endUtc": "2027-02-16T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-48/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-58/"
     },
     {
       "id": "sub-293111@sub-events",
@@ -1669,20 +1653,20 @@
       "source": "https://kalender.subonline.org/event/kaffee-kuchen-26/"
     },
     {
-      "id": "sub-294762@sub-events",
+      "id": "sub-304182@sub-events",
       "date": "2027-02-23",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-02-23",
       "allDay": false,
       "startUtc": "2027-02-23T18:30:00Z",
-      "endUtc": "2027-02-23T20:00:00Z",
+      "endUtc": "2027-02-23T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-39/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-59/"
     },
     {
       "id": "sub-294914@sub-events",
@@ -1877,20 +1861,20 @@
       "source": "https://kalender.subonline.org/event/mittendrin-meeteat-im-cafe-gluck-7/"
     },
     {
-      "id": "sub-297060@sub-events",
+      "id": "sub-304183@sub-events",
       "date": "2027-03-02",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-03-02",
       "allDay": false,
       "startUtc": "2027-03-02T18:30:00Z",
-      "endUtc": "2027-03-02T20:00:00Z",
+      "endUtc": "2027-03-02T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-40/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-60/"
     },
     {
       "id": "sub-297336@sub-events",
@@ -2133,20 +2117,20 @@
       "source": "https://kalender.subonline.org/event/braurosl-montag-am-nockherberg/"
     },
     {
-      "id": "sub-298901@sub-events",
+      "id": "sub-304184@sub-events",
       "date": "2027-03-09",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-03-09",
       "allDay": false,
       "startUtc": "2027-03-09T18:30:00Z",
-      "endUtc": "2027-03-09T20:00:00Z",
+      "endUtc": "2027-03-09T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-49/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-61/"
     },
     {
       "id": "sub-299077@sub-events",
@@ -2309,20 +2293,20 @@
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-53/"
     },
     {
-      "id": "sub-300083@sub-events",
+      "id": "sub-304186@sub-events",
       "date": "2027-03-16",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-03-16",
       "allDay": false,
       "startUtc": "2027-03-16T18:30:00Z",
-      "endUtc": "2027-03-16T20:00:00Z",
+      "endUtc": "2027-03-16T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-50/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-62/"
     },
     {
       "id": "sub-300085@sub-events",
@@ -2581,20 +2565,20 @@
       "source": "https://kalender.subonline.org/event/kaffee-kuchen-28/"
     },
     {
-      "id": "sub-302180@sub-events",
+      "id": "sub-304187@sub-events",
       "date": "2027-03-23",
       "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
       "description": "",
       "start": "19:30",
-      "end": "21:00",
+      "end": "21:30",
       "endDate": "2027-03-23",
       "allDay": false,
       "startUtc": "2027-03-23T18:30:00Z",
-      "endUtc": "2027-03-23T20:00:00Z",
+      "endUtc": "2027-03-23T20:30:00Z",
       "location": "Ort siehe Originaltermin",
       "category": "Im Zentrum",
       "ticket": null,
-      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-51/"
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-63/"
     },
     {
       "id": "sub-302437@sub-events",
@@ -2755,6 +2739,22 @@
       "category": "Im Zentrum",
       "ticket": null,
       "source": "https://kalender.subonline.org/event/viva-ts-treffen-66/"
+    },
+    {
+      "id": "sub-304188@sub-events",
+      "date": "2027-03-30",
+      "title": "Gruppe für schwule/bisexuelle Männer* mit Depressions- und Burnouterfahrung",
+      "description": "",
+      "start": "19:30",
+      "end": "21:30",
+      "endDate": "2027-03-30",
+      "allDay": false,
+      "startUtc": "2027-03-30T17:30:00Z",
+      "endUtc": "2027-03-30T19:30:00Z",
+      "location": "Ort siehe Originaltermin",
+      "category": "Im Zentrum",
+      "ticket": null,
+      "source": "https://kalender.subonline.org/event/gruppe-fur-schwule-bisexuelle-manner-mit-depressions-und-burnouterfahrung-64/"
     }
   ]
 }
